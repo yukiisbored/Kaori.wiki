@@ -16,3 +16,5 @@ I basically don't want to reinvent the wheel. If there's something that exists a
 ## Are you planning to port Kaori to phones or other platforms?
 Probably in the future. Since Kaori's design is pretty modular, minimal code changes are required to port a game to phones or other platforms. The thing that's platform specific is the loader. Currently, we only have a loader for the usual Personal (Linux, Windows, OS X). Probably in the future, I'll start creating a loader for android (and besides, it's actually [possible](https://github.com/gen2brain/go-sdl2-android-example)). For iOS, I basically can't, because I don't own an Apple computer that runs OS X.
 
+## Your grammar sucks
+English is *not* my native language by any means. If there's a mistake, please correct it and hopefully I'll improve my linguistic skill in the future.
